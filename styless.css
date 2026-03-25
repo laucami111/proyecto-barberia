@@ -1,0 +1,255 @@
+body{
+    background-color: black;
+}
+.redes{
+    background-color: beige;
+    color: black;
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    margin:0%;
+    height: fit-content;
+    height: 40px;
+}
+
+.uno ul{
+    list-style: none;
+    margin: 0;
+    padding: 0 ;
+    display: flex;
+}
+
+.lista{
+    width: fit-content;
+    padding: 15%;
+    padding-left: 15%;
+    padding-right: 25%;
+    border: 1px;
+    border-color: black;
+}
+
+.iconos{
+    padding: 3%;
+    margin: 5px;
+}
+
+.direccion{
+    text-align: center;
+    margin-inline-start: 35%;
+    color: black;
+}
+
+.container1{
+    background-color: black;
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+    text-align: center;
+    flex-direction: column;
+}
+
+.logo{
+    border: 2px beige;
+    text-align: center;
+}
+
+nav{
+    color: beige;
+}
+
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0 ;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.barberiacalle{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    margin: 0%;
+    height: fit-content;
+    height: 30px;
+}
+
+.contenedor1 {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0%;
+    padding: 0%;
+}
+
+.carousel-item {
+    margin: 0%;
+    height: 800px;
+}
+
+.fondo h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 10;
+    color: rgb(255, 255, 255);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.fondoNegro {
+    background-color: black;
+    height: 250px;
+}
+
+.experiencia {
+    text-align: center;
+    color: #0044ff;
+    padding-top: 70px;
+    padding-bottom: 20px;
+}
+
+.segundo {
+    text-align: center;
+    padding-bottom: 50px;
+    font-size: 20px;
+}
+
+.cortes {
+    position: relative;
+    background-image: url("./tercerFondo.png");
+    width: auto;
+    height: 1100px;
+    padding: 100px;
+}
+
+h4 {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 30px;
+    font-size: 30PX
+}
+
+.cortes img {
+    display: flex;
+    padding: 20px;
+    border-radius: 70px;
+    border-color: black;
+}
+
+.container {
+    width: fit-content;
+    display: ruby;
+    padding: 80px;
+}
+
+
+
+.container2 {
+    padding: 80px;
+
+}
+
+.container3 {
+    padding: 80PX;
+}
+
+.penultimoconter {
+    background-color: black;
+    height: fit-content;
+    width: auto;
+    display: flex;
+}
+
+.penultimoconter,
+.barberosFoto {
+    padding: 30px;
+}
+
+.text {
+    display: flex;
+    padding: 25px;
+    color: #0044ff;
+    font-size: 35px;
+    margin-top: 50px;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+    margin-top: 15px;
+    padding: 15px;
+    text-align:justify;
+}
+
+.containerpar {
+    max-width: 800px;
+    text-align: center;
+}
+button{
+    width: 30%;
+    border-radius: 15px;
+    height: 38px;
+    border-color: rgb(5, 42, 255);
+    background-color: transparent;
+    color: #0044ff;
+
+}
+
+.iconoredes{
+    background-color: black ;
+    display: flex;
+    height: max-content;
+    padding: 25px;
+    color: white;
+}
+.iconoredes, img{
+    text-align: center;
+}
+
+.footer{
+    background-color: black ;
+    display: flex;
+    padding: 40px;
+    margin:20px;
+    justify-content: center;
+    
+    color: rgb(255, 255, 255);}
+
+.footer .numero .direccion{
+    background-color: black;
+}
+
+#direccion{
+    padding: 20px;
+}
+#pedicita{
+    padding: 20px;
+}
+#seguir{
+    padding: 30px;
+
+}
+img{
+    margin: 4px;
+}
+
+a{
+    text-decoration: none;
+    color:white;
+}
+.direccion3{
+    color: white;
+    
+
+}
+.container10{
+    text-align: center;
+}

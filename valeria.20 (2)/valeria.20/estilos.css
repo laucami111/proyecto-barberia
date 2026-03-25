@@ -1,0 +1,116 @@
+.redes{
+    background-color: beige;
+    color: black;
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    margin:0%;
+    height: fit-content;
+    height: 40px;
+}
+
+.uno ul{
+    list-style: none;
+    margin: 0;
+    padding: 0 ;
+    display: flex;
+}
+
+.lista{
+    width: fit-content;
+    padding: 15%;
+    padding-left: 15%;
+    padding-right: 25%;
+    border: 1px;
+    border-color: black;
+}
+
+.iconos{
+    padding: 3%;
+    margin: 5px;
+}
+
+.direccion{
+    text-align: center;
+    margin-inline-start: 35%;
+}
+
+.container90{
+    background-color: rgb(29, 26, 26);
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+    text-align: center;
+    flex-direction: column;
+    height: 100%;
+    
+}
+
+.logo{
+    border: 2px beige;
+    background-color: #000000;
+}
+
+nav{
+    color: beige;
+}
+.barra{
+    background-color: #000000;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0 ;
+    display: flex;
+    justify-content: space-evenly;
+}
+.container1{
+    background-color: #000000;
+}
+.footer{
+    background-color: black ;
+    display: flex;
+    padding: 40px;
+    margin:20px;
+    justify-content: center;
+    margin: 0%;
+    
+    color: rgb(255, 255, 255);}
+
+.footer .numero .direccion{
+    background-color: black;
+}
+
+#direccion{
+    padding: 20px;
+}
+#pedicita{
+    padding: 20px;
+}
+#seguir{
+    padding: 30px;
+
+}
+img{
+    margin: 4px;
+}
+
+.direccion3{
+    color: white;
+    
+
+}
+.container10{
+    text-align: center;
+    
+}
+a{
+    text-decoration: none !important;
+    color:white !important;
+    
+}

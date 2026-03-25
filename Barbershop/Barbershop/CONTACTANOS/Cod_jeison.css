@@ -1,0 +1,179 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(36, 34, 34);
+    color: #333;
+}
+
+.redes {
+    background-color: beige;
+    color: black;
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    margin: 0%;
+    height: fit-content;
+    height: 40px;
+    width: var(--full-widht);
+    border-radius: 15px;
+}
+
+.uno ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.lista {
+    width: fit-content;
+    padding: 15%;
+    padding-left: 15%;
+    padding-right: 25%;
+    border: 1px;
+    border-color: black;
+}
+
+.iconos {
+    padding: 3%;
+    margin: 5px;
+}
+
+.direccion {
+    text-align: center;
+    margin-inline-start: 35%;
+}
+
+.container1 {
+    background-color: black;
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+    text-align: center;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.logo {
+    border: 2px beige;
+}
+
+nav {
+    color: beige;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.contenedor {
+    max-width: 800px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: black;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px 0 5px;
+    color: beige;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea {
+    width: calc(100% - 5px);
+    padding: 10px;
+    margin: 5px 0 20px;
+    border: 2px solid #0044FF;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: none;
+}
+
+input[type="submit"] {
+    background-color: transparent;
+    color: #0044FF;
+    border: 1PX;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #0044FF;
+    color: white;
+}
+
+div[align="center"] {
+    text-align: center;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+.boton {
+    border-color: aqua;
+    border: 19px;
+    border-radius: 15px;
+    background-color: transparent;
+    color: azure;
+}
+
+.footer {
+    background-color: black;
+    display: flex;
+    padding: 40px;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+}
+
+.footer .numero .direccion {
+    background-color: black;
+}
+
+#direccion {
+    padding: 20px;
+}
+
+#pedicita {
+    padding: 20px;
+}
+
+#seguir {
+    padding: 30px;
+}
+
+img {
+    margin: 4px;
+}
+a{
+    text-decoration: none !important;
+    color:white !important;
+    
+}

@@ -1,0 +1,101 @@
+body{
+    background-color: rgb(36, 34, 34);
+}
+
+.redes{
+    background-color: beige;
+    color: black;
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    margin:0%;
+    height: fit-content;
+    height: 40px;
+    width: var(--full-widht);
+    border-radius: 15px;
+}
+
+.uno ul{
+    list-style: none;
+    margin: 0;
+    padding: 0 ;
+    display: flex;
+}
+
+.lista{
+    width: fit-content;
+    padding: 15%;
+    padding-left: 15%;
+    padding-right: 25%;
+    border: 1px;
+    border-color: black;
+}
+
+.iconos{
+    padding: 3%;
+    margin: 5px;
+}
+
+.direccion{
+    text-align: center;
+    margin-inline-start: 35%;
+}
+
+.container1{
+    background-color: black;
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+    text-align: center;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.logo{
+    border: 2px beige;
+}
+
+nav{
+    color: beige;
+}
+
+ul{
+    list-style: none;
+    padding: 0 ;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.footer {
+    background-color: black;
+    display: flex;
+    padding: 40px;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+}
+
+.footer .numero .direccion {
+    background-color: black;
+}
+
+#direccion {
+    padding: 20px;
+}
+
+#pedicita {
+    padding: 20px;
+}
+
+#seguir {
+    padding: 30px;
+}
+
+img {
+    margin: 4px;
+}
+
+a{
+    text-decoration: none !important;
+    color:white !important;
+    
+}
